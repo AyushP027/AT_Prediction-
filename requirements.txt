@@ -101,6 +101,13 @@ wcwidth==0.9.6
 websockets==17.4
 wrapt==2.5.2
 streamlit
-pandas
 numpy
+pandas
 scikit-learn
+scipy
+statsmodels
+feature-engine
+joblib
+SQLAlchemy
+PyMySQL
+matplotlib
