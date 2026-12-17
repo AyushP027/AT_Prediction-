@@ -100,3 +100,7 @@ watchdog==7.1.1
 wcwidth==0.9.6
 websockets==17.4
 wrapt==2.5.2
+streamlit
+pandas
+numpy
+scikit-learn
