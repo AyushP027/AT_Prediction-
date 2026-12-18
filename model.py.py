@@ -11,7 +11,7 @@ import pickle
 
 poly_model = pickle.load(open('poly_model.pkl', 'rb'))
 impute = pickle.load(open("meanimpute", "rb"))
-winzor = pickle.load(open("winzor", "rb"))
+winsor = pickle.load(open("winzor", "rb"))
 
 def predict_AT(data):
     clean1 = pd.DataFrame(
