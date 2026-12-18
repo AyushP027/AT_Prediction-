@@ -9,3 +9,5 @@ joblib
 SQLAlchemy
 PyMySQL
 matplotlib
+seaborn
+openpyxl
