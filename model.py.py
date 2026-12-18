@@ -9,9 +9,12 @@ import pandas as pd
 import streamlit as st
 import pickle
 
+import pickle, joblib
+
+impute = joblib.load('meanimpute')
+winsor = joblib.load('winzor')
 poly_model = pickle.load(open('poly_model.pkl', 'rb'))
 impute = pickle.load(open("meanimpute", "rb"))
-winsor = pickle.load(open("winzor", "rb"))
 
 def predict_AT(data):
     clean1 = pd.DataFrame(
