@@ -34,7 +34,7 @@ def predict_AT(data):
 
 def main():
     st.title("AT prediction")
-    st.sidebar.title("Fuel Efficiency prediction")
+    st.sidebar.title("AT Prediction")
 
     html_temp = """
     <div style="background-color:tomato;padding:10px">
